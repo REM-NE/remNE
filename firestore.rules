@@ -1,0 +1,30 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function ehAdmin() {
+      return request.auth != null
+        && request.auth.uid in [
+          'TROCAR-PELO-UID-DO-ADMIN'
+        ];
+    }
+
+    match /{colecao}/{id} {
+      allow read: if colecao in ['home', 'carousel', 'eventos-e-noticias', 'recursos', 'publicacoes', 'about', 'biblioteca'];
+      allow write: if ehAdmin()
+        && colecao in ['home', 'carousel', 'eventos-e-noticias', 'recursos', 'publicacoes', 'about', 'biblioteca'];
+    }
+
+    match /instituicoes/{id} {
+      allow read: if true;
+      allow create, update: if ehAdmin()
+        && request.resource.data.keys().hasOnly(['uf', 'sigla', 'nome', 'membros'])
+        && request.resource.data.uf is string && request.resource.data.uf.size() == 2
+        && request.resource.data.sigla is string && request.resource.data.sigla.size() > 0 && request.resource.data.sigla.size() <= 30
+        && request.resource.data.nome is string && request.resource.data.nome.size() > 0 && request.resource.data.nome.size() <= 150
+        && request.resource.data.membros is list && request.resource.data.membros.size() <= 200;
+      allow delete: if ehAdmin();
+    }
+  }
+}
