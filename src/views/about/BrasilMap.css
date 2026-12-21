@@ -124,6 +124,10 @@
   cursor: pointer;
 }
 
+#map .model-davi .state.fixed-color.active .shape {
+  fill: #d23348 !important;
+}
+
 #map .model-davi .state.fixed-color .label_icon_state {
   fill: #fff !important;
 }
