@@ -1,13 +1,13 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
+import mapaLogo from '../../assets/images/mapa-logo.png';
 import './BrasilMap.css';
 import SideBar from './SideBar';
-import mapaLogo from '../../assets/images/mapa-logo.png';
 
 const BrazilMap = () => {
   const [activeState, setActiveState] = useState(null);
   const [activeStateName, setActiveStateName] = useState('Nenhum estado selecionado');
-  const statesWithFixedColor = ['ce', 'rn', 'pe', 'al', 'ba'];
-  const statesFromNortheast = ['ce', 'rn', 'pb', 'al', 'ba', "pe", "se", "ma", "pi"];
+  const statesWithFixedColor = ['ce', 'rn', 'pe', 'al', 'ba', 'pr'];
+  const highlightedStates = ['ce', 'rn', 'pb', 'al', 'ba', "pe", "se", "ma", "pi", "pr"];
 
   const handleStateClick = (e, uf, name) => {
     const chooseState = () => {
@@ -21,7 +21,7 @@ const BrazilMap = () => {
 
   const getStateClass = (uf) => {
     const isFixedColor = statesWithFixedColor.includes(uf);
-    const isFromNortheast = statesFromNortheast.includes(uf);
+    const isFromNortheast = highlightedStates.includes(uf);
     return `state ${activeState === uf ? 'active' : ''} ${isFixedColor ? 'fixed-color' : ''} ${isFromNortheast ? 'northeast' : ''}`;
   };
 

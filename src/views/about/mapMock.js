@@ -47,10 +47,40 @@ export const maindata = {
               "url_imagem": "https://i.imgur.com/fjsdypy.jpeg"
             },
             {
+              "nome": "Alessandra Costa Freitas",
+              "email": "ale1.cfp@gmail.com",
+              "link_lattes": "http://lattes.cnpq.br/8372945513372742",
+              "url_imagem": "https://i.imgur.com/43lUBbJ.jpeg"
+            },
+            {
               "nome": "Alexandre da Silva Souza",
               "email": "assouza.lm@gmail.com",
               "link_lattes": "http://lattes.cnpq.br/2356721216952616",
               "url_imagem": "https://i.imgur.com/M8R7mBu.jpeg"
+            },
+            {
+              "nome": "Bruno Brito Souza",
+              "email": "bruno3817380@gmail.com",
+              "link_lattes": "https://lattes.cnpq.br/3577470291591071",
+              "url_imagem": "https://i.imgur.com/e5h0878.jpeg"
+            },
+            {
+              "nome": "Caio Fabio dos Santos de Oliveira",
+              "email": "caiofabio@ufba.br",
+              "link_lattes": "https://busca-cv-lattes.cnpq.br/curriculo/6880234266177200",
+              "url_imagem": "https://i.imgur.com/g31kfQB.png"
+            },
+            {
+              "nome": "Célia Barros Nunes",
+              "email": "celiabns@gmail.com",
+              "link_lattes": "https://busca-cv-lattes.cnpq.br/curriculo/5885292919107897",
+              "url_imagem": "https://i.imgur.com/MsnEgJv.jpeg"
+            },
+            {
+              "nome": "Daniela Paulo dos Santos",
+              "email": "danilfs.mat@gmail.com",
+              "link_lattes": "https://busca-cv-lattes.cnpq.br/curriculo/5683083039329504",
+              "url_imagem": "https://i.imgur.com/yNf7c4s.jpeg"
             },
             {
               "nome": "Diná da Silva Correia",
@@ -65,10 +95,22 @@ export const maindata = {
               "url_imagem": "https://i.imgur.com/4hditFs.jpeg"
             },
             {
+              "nome": "Eurivalda Ribeiro dos Santos Santana",
+              "email": "eurivalda@uesc.br",
+              "link_lattes": "http://lattes.cnpq.br/7240586669577145",
+              "url_imagem": "https://i.imgur.com/hMVdHUC.jpeg"
+            },
+            {
               "nome": "Felipe de Almeida Mendonça Falcão",
               "email": "felipefalcao509@gmail.com",
               "link_lattes": "http://lattes.cnpq.br/1990473602266449",
               "url_imagem": "https://i.imgur.com/Q3wWQZ7.jpeg"
+            },
+            {
+              "nome": "Hugo Cardoso da Cruz",
+              "email": "hccruz.lma@uesc.br",
+              "link_lattes": "http://lattes.cnpq.br/2795546393015689",
+              "url_imagem": "https://i.imgur.com/sNqAvmJ.jpeg"
             },
             {
               "nome": "John Leon de Almeida Moura",
@@ -77,10 +119,28 @@ export const maindata = {
               "url_imagem": "https://i.imgur.com/AhNBfwa.jpeg"
             },
             {
+              "nome": "José Carlos Gabriel de Souza",
+              "email": "professorcal@gmail.com",
+              "link_lattes": "https://lattes.cnpq.br/8421834101347703",
+              "url_imagem": "https://i.imgur.com/09eUv04.jpeg"
+            },
+            {
               "nome": "Juana Maria Arrieta Arrieta",
               "email": "juanaarrietaarrieta@gmail.com",
               "link_lattes": "https://lattes.cnpq.br/1209387388271724",
               "url_imagem": "https://i.imgur.com/O5o7Jkw.png"
+            },
+            {
+              "nome": "Larissa Oliveira Santos",
+              "email": "lari.ssasantols534@gmail.com",
+              "link_lattes": "https://lattes.cnpq.br/0615848301681452",
+              "url_imagem": "https://i.imgur.com/qNL8q01.jpeg"
+            },
+            {
+              "nome": "Maisa Botelho Bidu",
+              "email": "maisabotelho765@gmail.com",
+              "link_lattes": "http://lattes.cnpq.br/0766046821566188",
+              "url_imagem": "https://i.imgur.com/eG56Wfj.jpeg"
             },
             {
               "nome": "Manoel Silva Duarte",
@@ -107,16 +167,22 @@ export const maindata = {
               "url_imagem": "https://i.imgur.com/JW5EhnP.jpeg"
             },
             {
+              "nome": "Marleide Campos Santos Costa",
+              "email": "marleide.censo@gmail.com",
+              "link_lattes": "http://lattes.cnpq.br/8495990703556006",
+              "url_imagem": "https://i.imgur.com/DBs2xhC.jpeg"
+            },
+            {
               "nome": "Rayane Vieira Ribeiro",
               "email": "prof.rvribeiro@gmail.com",
-              "link_lattes": "https://lattes.cnpq.br/51242868",
-              "url_imagem": "https://drive.google.com/open?id=13av808fDMclk"
+              "link_lattes": "https://lattes.cnpq.br/5124286869141878",
+              "url_imagem": "https://i.imgur.com/ZTxP8rf.jpeg"
             },
             {
               "nome": "Reilan Bomfim da Silva",
               "email": "reilanbomfim@gmail.com",
-              "link_lattes": "http://lattes.cnpq.br/129402125",
-              "url_imagem": "https://drive.google.com/open?id=1DslqtekOVL.Jd"
+              "link_lattes": "http://lattes.cnpq.br/1294021251363113",
+              "url_imagem": "https://i.imgur.com/7MjTmrl.jpeg"
             },
             {
               "nome": "Saray Carolina Carrillo Paternina",
@@ -173,55 +239,7 @@ export const maindata = {
               "url_imagem": "https://i.imgur.com/d78UDw2.jpeg"
             }
           ]
-        },
-        // {
-        //   "nome": "Secretaria Municipal de Educação de Itabuna-BA",
-        //   "sigla": "SME-Itabuna",
-        //   "membros": [
-        //     {
-        //       "nome": "Silvana Carvalho de Almeida",
-        //       "email": "siilvanacarvalho2022@gmail.com",
-        //       "link_lattes": "http://lattes.cnpq.br/5743295491804586",
-        //       "url_imagem": "https://i.imgur.com/DYCQslr.png"
-        //     }
-        //   ]
-        // },
-        // {
-        //   "nome": "Centro de Atenção Integral a Criança - CAIC, Centro Integrado Cristo Redentor",
-        //   "sigla": "CAIC",
-        //   "membros": [
-        //     {
-        //       "nome": "Lucivânia da Silva Costa Ribeiro",
-        //       "email": "lucivaniacostaribeiro01@gmail.com",
-        //       "link_lattes": "https://lattes.cnpq.br/2248122283645968",
-        //       "url_imagem": "https://i.imgur.com/CDwNoke.jpeg"
-        //     }
-        //   ]
-        // },
-        // {
-        //   "nome": "Secretaria Municipal de Educação de São José da Vitória-BA",
-        //   "sigla": "SME-SJV",
-        //   "membros": [
-        //     {
-        //       "nome": "Geníria Almeida dos Santos Souza",
-        //       "email": "janasouza10@yahoo.com",
-        //       "link_lattes": "http://lattes.cnpq.br/6715420279974005",
-        //       "url_imagem": "https://i.imgur.com/mp5sV63.png"
-        //     }
-        //   ]
-        // },
-        // {
-        //   "nome": "Escola Beabá",
-        //   "sigla": "BEABÁ",
-        //   "membros": [
-        //     {
-        //       "nome": "Daniela Paulo dos Santos",
-        //       "email": "danilfs.mat@gmail.com",
-        //       "link_lattes": "http://lattes.cnpq.br/5683083039329504",
-        //       "url_imagem": "https://i.imgur.com/64A7zro.jpeg"
-        //     }
-        //   ]
-        // }
+        }
       ]
     },
     {
@@ -272,20 +290,20 @@ export const maindata = {
             {
               "nome": "Dayany Barros Ferreira",
               "email": "dayanybarros@gmail.com",
-              "link_lattes": "http://lattes.cnpq.br/343625232",
-              "url_imagem": "https://drive.google.com/open?id=1nvg24bz7yt8Ef"
+              "link_lattes": "http://lattes.cnpq.br/3436252328508573",
+              "url_imagem": "https://i.imgur.com/aMGg1NZ.jpeg"
             },
             {
               "nome": "José Aires de Castro Filho",
               "email": "aires@virtual.ufc.br",
-              "link_lattes": "http://lattes.cnpq.br/100117270",
-              "url_imagem": "https://drive.google.com/open?id=1PlzanyUtqTj41"
+              "link_lattes": "http://lattes.cnpq.br/1001172700194924",
+              "url_imagem": "https://i.imgur.com/7pKCa0l.jpeg"
             },
             {
-              "nome": "Josiane Marques Duarte",
-              "email": "josiane.marques@educa",
-              "link_lattes": "https://wwws.cnpq.br/cvlattesw",
-              "url_imagem": "https://drive.google.com/open?id=1PK1vBHg7ynR"
+              "nome": "Josiane Marques Duarte Almeida",
+              "email": "josiane.marques@educacao.fortaleza.ce.gov.br",
+              "link_lattes": "https://busca-cv-lattes.cnpq.br/curriculo/9012657836157873",
+              "url_imagem": "https://i.imgur.com/SGuPs4I.jpeg"
             },
             {
               "nome": "Juliana Evaristo Costa",
@@ -298,6 +316,12 @@ export const maindata = {
               "email": "juscileide@virtual.ufc.br",
               "link_lattes": "http://lattes.cnpq.br/2525374702919730",
               "url_imagem": "https://i.imgur.com/yBraHNO.jpeg"
+            },
+            {
+              "nome": "Rayssa Melo de Oliveira",
+              "email": "rayssamelodeoliveira@gmail.com",
+              "link_lattes": "http://lattes.cnpq.br/9598760381296500",
+              "url_imagem": "https://i.imgur.com/6X2Nzdg.jpeg"
             }
           ]
         },
@@ -310,6 +334,12 @@ export const maindata = {
               "email": "edicarlos.pereira@ufca.edu.br",
               "link_lattes": "http://lattes.cnpq.br/7323917846678454",
               "url_imagem": "https://i.imgur.com/2NArUcp.jpeg"
+            },
+            {
+              "nome": "Gabriel Elias de Oliveira",
+              "email": "gabriel.elias@aluno.ufca.edu.br",
+              "link_lattes": "https://lattes.cnpq.br/3112905476702197",
+              "url_imagem": "https://i.imgur.com/HYu9kOm.jpeg"
             },
             {
               "nome": "José Valdelaneo David Sousa Nunes",
@@ -377,6 +407,30 @@ export const maindata = {
               "email": "ernani.santos@upe.br",
               "link_lattes": "http://lattes.cnpq.br/2183864514413741",
               "url_imagem": "https://i.imgur.com/D5WCZO4.jpeg"
+            },
+            {
+              "nome": "Jane Cleide Lourenço Pereira",
+              "email": "jane.clourenco@upe.br",
+              "link_lattes": "https://busca-cv-lattes.cnpq.br/curriculo/3313662864787361",
+              "url_imagem": "https://i.imgur.com/zQceARL.jpeg"
+            },
+            {
+              "nome": "Jesica Barbosa Dantas",
+              "email": "jesica.barbosadantas@upe.br",
+              "link_lattes": "https://busca-cv-lattes.cnpq.br/curriculo/7055215560998905",
+              "url_imagem": "https://i.imgur.com/7tlPcR4.jpeg"
+            },
+            {
+              "nome": "Josué Ferreira dos Santos",
+              "email": "josue.fsfilho@upe.br",
+              "link_lattes": "https://busca-cv-lattes.cnpq.br/curriculo/6646791842353970",
+              "url_imagem": "https://i.imgur.com/vrVaJ36.jpeg"
+            },
+            {
+              "nome": "Rafaela Correia de Lima Albuquerque",
+              "email": "rafaela.clima@upe.br",
+              "link_lattes": "http://lattes.cnpq.br/4686950958214054",
+              "url_imagem": "https://i.imgur.com/UfDlQF4.jpeg"
             }
           ]
         }
@@ -394,14 +448,14 @@ export const maindata = {
             {
               "nome": "Ana Carolina Costa Silva",
               "email": "anacarolinacs663@gmail.com",
-              "link_lattes": "https://lattes.cnpq.br/84687922",
-              "url_imagem": "https://drive.google.com/open?id=1aL5DwBw70S"
+              "link_lattes": "https://lattes.cnpq.br/8468792235766788",
+              "url_imagem": "https://i.imgur.com/i6I9gxZ.jpeg"
             },
             {
               "nome": "Ana Claudia Costa Silva",
               "email": "anaclaudiacs.2725@gmail.com",
-              "link_lattes": "http://lattes.cnpq.br/974353062",
-              "url_imagem": "https://drive.google.com/open?id=1d7JV8JVPme"
+              "link_lattes": "http://lattes.cnpq.br/9743530621293983",
+              "url_imagem": "https://i.imgur.com/rxQl7Mj.png"
             },
             {
               "nome": "Brunno Ferreira de Oliveira Santos",
@@ -467,20 +521,20 @@ export const maindata = {
             {
               "nome": "Adan Santos Martens",
               "email": "adanm9090@gmail.com",
-              "link_lattes": "http://lattes.cnpq.br/628346710",
-              "url_imagem": "https://drive.google.com/open?id=1A0be0EKTzFas"
+              "link_lattes": "http://lattes.cnpq.br/6283467103791489",
+              "url_imagem": "https://i.imgur.com/wqjEWxF.jpeg"
             },
             {
               "nome": "André Luis Trevisan",
               "email": "andreluistrevisan@gmail.com",
-              "link_lattes": "http://lattes.cnpq.br/316601022",
-              "url_imagem": "https://drive.google.com/open?id=1XYBXIKNSf28M"
+              "link_lattes": "http://lattes.cnpq.br/3166010229447391",
+              "url_imagem": "https://i.imgur.com/lAzRQ1I.jpeg"
             },
             {
-              "nome": "Eliane Maria de Oliveira",
+              "nome": "Eliane Maria de Oliveira Araman",
               "email": "elianearaman@utfpr.edu.br",
-              "link_lattes": "http://lattes.cnpq.br/123775716",
-              "url_imagem": "https://drive.google.com/open?id=1cM2zEZorOW"
+              "link_lattes": "http://lattes.cnpq.br/1237757168533855",
+              "url_imagem": "https://i.imgur.com/xOfZUVp.png"
             }
           ]
         },
@@ -491,8 +545,8 @@ export const maindata = {
             {
               "nome": "Adan Santos Martens",
               "email": "adanm9090@gmail.com",
-              "link_lattes": "http://lattes.cnpq.br/628346710",
-              "url_imagem": "https://drive.google.com/open?id=1A0be0EKTzFas"
+              "link_lattes": "http://lattes.cnpq.br/6283467103791489",
+              "url_imagem": "https://i.imgur.com/wqjEWxF.jpeg"
             }
           ]
         }
