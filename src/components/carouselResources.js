@@ -15,7 +15,7 @@ export default function CarouselResources({ data, id = "carousel" }) {
                         <div className={`carousel-item ${index === 0 ? "active" : ""} red-section`} key={index}>
                             <img src={item.imageURL ? item.imageURL : news1} className="red-img w-100 resource-carousel-image" alt="Red" />
                             <div className="red-content d-flex flex-column justify-content-center align-items-center">
-                                <h1 className='red-title'>{item.title}</h1>
+                                <h2 className='red-title'>{item.title}</h2>
                                 <p className='red-text'>{item.text}</p>
                                 <div className='red-actions'>
                                     <button className="red-btn" onClick={() => navigate('/recursos-educacionais')}>Veja Mais</button>

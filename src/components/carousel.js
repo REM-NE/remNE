@@ -14,7 +14,7 @@ export default function Carousel({ images, id = "carousel" }) {
               <img
                 src={image.imageURL}
                 className="d-block w-100 home-carousel-image"
-                alt={`slide-${index}`}
+                alt={`Destaque ${index + 1} da REM-NE`}
               />
             </div>
           ))}

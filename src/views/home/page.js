@@ -103,7 +103,7 @@ export default function Home() {
 
         {/* Cards */}
         <div className="home-news justify-content-center">
-          <h1 className='main-title'>Últimas Notícias</h1>
+          <h2 className='main-title'>Últimas Notícias</h2>
           <div className="home-news-list">
             {newsData.map((item) => (
               <Link key={item.id} to={"eventos-e-noticias/post/" + item.id}>
@@ -123,7 +123,7 @@ export default function Home() {
       </div >
       {Array.isArray(resourcesData) && <CarouselResources data={resourcesData} id="resourcesCarousel" />}
       <div className="instagram-posts">
-        <h1 className='main-title'>Siga a <a href="https://www.instagram.com/remne/" target="_blank" rel="noopener noreferrer">REM-NE</a> no Instagram!</h1>
+        <h2 className='main-title'>Siga a <a href="https://www.instagram.com/remne/" target="_blank" rel="noopener noreferrer">REM-NE</a> no Instagram!</h2>
         <div data-behold-id="MZu7Iovm2aAychKp2K34"></div>
       </div>
     </div >
