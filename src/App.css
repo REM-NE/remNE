@@ -1084,3 +1084,63 @@ a {
     animation: App-logo-spin infinite 20s linear;
   }
 }
+.site-notification {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 100000;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: min(420px, calc(100vw - 32px));
+  padding: 12px 12px 12px 16px;
+  border: var(--borda-padrao);
+  border-radius: var(--arredondamento-borda);
+  background: #fff;
+  color: var(--cor-texto-principal);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  font-size: 15px;
+}
+
+.site-notification-icon {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #1f7a3d;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.site-notification.error .site-notification-icon {
+  background: #b42318;
+}
+
+.site-notification button {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: #5c5c5c;
+  font-size: 20px;
+  line-height: 1;
+}
+
+.site-notification button:hover {
+  background: var(--cor-primaria-100);
+}
+
+@media (max-width: 720px) {
+  .site-notification {
+    right: 16px;
+    left: 16px;
+    bottom: 16px;
+    max-width: none;
+  }
+}
