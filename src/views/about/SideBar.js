@@ -1,24 +1,15 @@
 import React, { useEffect, useState } from "react";
 import "./SideBar.css";
-import { maindata } from "./mapMock";
+import { linkSeguro } from "./instituicoes";
 
 function SideBar({
   activeState,
   activeStateName,
+  instituicoes,
 }) {
   const [selectedInstitution, setSelectedInstitution] = useState(null);
-  const [selectedState, setSelectedState] = useState(null);
 
-  // Encontra o estado correto de forma case-insensitive
   useEffect(() => {
-    if (activeState) {
-      const state = maindata.estados.find(
-        (estado) => estado.sigla.toLowerCase() === activeState.toLowerCase()
-      );
-      setSelectedState(state || null);
-    } else {
-      setSelectedState(null);
-    }
     setSelectedInstitution(null);
   }, [activeState]);
 
@@ -26,7 +17,7 @@ function SideBar({
     setSelectedInstitution(institution);
   };
 
-  if (!selectedState) {
+  if (!instituicoes.length) {
     return (
       <aside className="side-bar" aria-live="polite">
         <div className="side-bar__subtitle-state">
@@ -85,14 +76,16 @@ function SideBar({
                 <strong>{professor.nome}</strong>
                 <span>{professor.email}</span>
               </div>
-              <a
-                href={professor.link_lattes}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="side-bar__lattes"
-              >
-                Currículo Lattes
-              </a>
+              {linkSeguro(professor.link_lattes) && (
+                <a
+                  href={linkSeguro(professor.link_lattes)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="side-bar__lattes"
+                >
+                  Currículo Lattes
+                </a>
+              )}
             </div>
           ))}
         </div>
@@ -121,13 +114,13 @@ function SideBar({
           </svg>
 
           <h2 className="side-bar__title">
-            {activeStateName || selectedState.nome}
+            {activeStateName}
           </h2>
         </div>
 
-        {selectedState.instituicoes && selectedState.instituicoes.length > 1 ? (
+        {instituicoes.length > 1 ? (
           <p className="subtitle">
-            {selectedState.instituicoes.length} instituições encontradas.
+            {instituicoes.length} instituições encontradas.
           </p>
         ) : (
           <p className="subtitle">
@@ -135,7 +128,7 @@ function SideBar({
           </p>)}
       </div>
       <ul className="side-bar__list">
-        {selectedState.instituicoes.map((instituicao, index) => (
+        {instituicoes.map((instituicao, index) => (
           <li
             key={instituicao.nome + index}
             className="side-bar__item-wrap"

@@ -58,6 +58,7 @@ export default function AboutPage() {
       <BrasilMap />
       <div className="container mt-5">
         {currentUser && <PathButton text="Editar Página do Sobre" path="/sobre/edit" />}
+        {currentUser && <PathButton text="Editar mapa da rede" path="/sobre/mapa/edit" />}
       </div>
       {/* Conteúdo do Firestore */}
       {aboutData.length === 0 && <p className="container">Nenhum conteúdo encontrado.</p>}

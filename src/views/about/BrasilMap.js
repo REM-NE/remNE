@@ -1,13 +1,22 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import mapaLogo from '../../assets/images/mapa-logo.png';
+import { notify } from '../../App';
 import './BrasilMap.css';
+import { carregarInstituicoes, ufsComInstituicao } from './instituicoes';
 import SideBar from './SideBar';
 
 const BrazilMap = () => {
   const [activeState, setActiveState] = useState(null);
   const [activeStateName, setActiveStateName] = useState('Nenhum estado selecionado');
-  const statesWithFixedColor = ['ce', 'rn', 'pe', 'al', 'ba', 'pr'];
+  const [instituicoes, setInstituicoes] = useState([]);
+  const statesWithFixedColor = ufsComInstituicao(instituicoes);
   const highlightedStates = ['ce', 'rn', 'pb', 'al', 'ba', "pe", "se", "ma", "pi", "pr"];
+
+  useEffect(() => {
+    carregarInstituicoes()
+      .then(setInstituicoes)
+      .catch(() => notify("Não foi possível carregar as instituições do mapa.", "error"));
+  }, []);
 
   const handleStateClick = (e, uf, name) => {
     const chooseState = () => {
@@ -16,11 +25,11 @@ const BrazilMap = () => {
     }
 
     e.preventDefault();
-    statesWithFixedColor.includes(uf) && chooseState();
+    statesWithFixedColor.has(uf) && chooseState();
   };
 
   const getStateClass = (uf) => {
-    const isFixedColor = statesWithFixedColor.includes(uf);
+    const isFixedColor = statesWithFixedColor.has(uf);
     const isFromNortheast = highlightedStates.includes(uf);
     return `state ${activeState === uf ? 'active' : ''} ${isFixedColor ? 'fixed-color' : ''} ${isFromNortheast ? 'northeast' : ''}`;
   };
@@ -204,7 +213,11 @@ const BrazilMap = () => {
           </g>
         </svg>
       </div>
-      <SideBar activeState={activeState} activeStateName={activeStateName} />
+      <SideBar
+        activeState={activeState}
+        activeStateName={activeStateName}
+        instituicoes={instituicoes.filter((instituicao) => instituicao.uf.toLowerCase() === activeState)}
+      />
     </div>
   );
 };

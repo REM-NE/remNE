@@ -4,6 +4,7 @@ import './App.css';
 import logo from './assets/images/logo.png';
 import { AuthProvider } from './utils/authContext';
 import AboutForm from "./views/about/edit";
+import EditorMapa from "./views/about/editorMapa";
 import AboutPage from "./views/about/page";
 import LoginPage from "./views/auth/login";
 import HomeForm from "./views/home/edit";
@@ -158,6 +159,7 @@ function AppRoutes() {
             <Route path="publicacoes/post/:postId" element={<PublicationsPost />} />
             <Route path="biblioteca/post/:postId" element={<LibraryPost />} />
             <Route path="sobre/edit" element={<PrivateRoute><AboutForm /></PrivateRoute>} />
+            <Route path="sobre/mapa/edit" element={<PrivateRoute><EditorMapa /></PrivateRoute>} />
             <Route path="auth/login" element={<LoginPage />} />
           </Route>
           <Route path="*" element={<NotFound />} />
