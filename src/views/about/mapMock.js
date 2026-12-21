@@ -100,12 +100,12 @@ export const maindata = {
               "link_lattes": "http://lattes.cnpq.br/7240586669577145",
               "url_imagem": "https://i.imgur.com/hMVdHUC.jpeg"
             },
-            {
-              "nome": "Felipe de Almeida Mendonça Falcão",
-              "email": "felipefalcao509@gmail.com",
-              "link_lattes": "http://lattes.cnpq.br/1990473602266449",
-              "url_imagem": "https://i.imgur.com/Q3wWQZ7.jpeg"
-            },
+            // {
+            //   "nome": "Felipe de Almeida Mendonça Falcão",
+            //   "email": "felipefalcao509@gmail.com",
+            //   "link_lattes": "http://lattes.cnpq.br/1990473602266449",
+            //   "url_imagem": "https://i.imgur.com/Q3wWQZ7.jpeg"
+            // },
             {
               "nome": "Hugo Cardoso da Cruz",
               "email": "hccruz.lma@uesc.br",
@@ -142,12 +142,12 @@ export const maindata = {
               "link_lattes": "http://lattes.cnpq.br/0766046821566188",
               "url_imagem": "https://i.imgur.com/eG56Wfj.jpeg"
             },
-            {
-              "nome": "Manoel Silva Duarte",
-              "email": "mandumat@gmail.com",
-              "link_lattes": "http://lattes.cnpq.br/3647831967900302",
-              "url_imagem": "https://i.imgur.com/ocY5Tnl.jpeg"
-            },
+            // {
+            //   "nome": "Manoel Silva Duarte",
+            //   "email": "mandumat@gmail.com",
+            //   "link_lattes": "http://lattes.cnpq.br/3647831967900302",
+            //   "url_imagem": "https://i.imgur.com/ocY5Tnl.jpeg"
+            // },
             {
               "nome": "Maria Elizabete Souza Couto",
               "email": "melizabetesc@gmail.com",
