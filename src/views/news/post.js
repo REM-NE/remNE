@@ -3,6 +3,7 @@ import { useParams } from "react-router-dom";
 import '../../App.css';
 import Banner from "../../components/banner";
 import { getDocumentById } from "../../cotrollers/firebaseCollections";
+import { useTituloPagina } from "../../utils/tituloPagina";
 import './news.css';
 
 export default function LibraryPost() {
@@ -14,6 +15,8 @@ export default function LibraryPost() {
         imageURL: "",
         link: ""
     });
+
+    useTituloPagina(postData.title);
 
     useEffect(() => {
         getDocumentById("eventos-e-noticias", postId)

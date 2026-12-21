@@ -24,6 +24,7 @@ import ResourcesPage from "./views/resources/page";
 import ResourcesPost from "./views/resources/post";
 import NotFound from "./views/not found/notfound";
 import PrivateRoute from "./utils/privateRoute";
+import { definirTitulo, tituloDaRota } from "./utils/tituloPagina";
 
 export function notify(message, type = "success") {
   window.dispatchEvent(new CustomEvent("app-notification", { detail: { message, type } }));
@@ -61,6 +62,10 @@ function AppRoutes() {
   const lastPathRef = useRef(location.pathname);
   const [isLoading, setIsLoading] = useState(true);
   const [isInitialLoad, setIsInitialLoad] = useState(true);
+
+  useEffect(() => {
+    definirTitulo(tituloDaRota(location.pathname));
+  }, [location.pathname]);
 
   useEffect(() => {
     const hasEnteredSiteBefore = sessionStorage.getItem("rem_site_opened");
